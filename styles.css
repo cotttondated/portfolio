@@ -1,0 +1,99 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #ffe4ec; /* light pink */
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 500; /* slightly bold */
+}
+
+/* Header */
+header {
+  background: #ff80ab; /* medium pink */
+  color: #fff;
+  padding: 1rem 0;
+}
+
+header h1 {
+  display: inline;
+  margin-left: 1rem;
+  font-size: 1.5rem;
+}
+
+nav ul {
+  float: right;
+  margin-right: 1rem;
+  list-style: none;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #ffd1e8; /* pastel hover */
+}
+
+/* Sections */
+.section {
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 1rem;
+  color: #e91e63; /* dark pink for headings */
+}
+
+h3 {
+  margin: 1rem 0 0.5rem;
+  color: #ad1457; /* deep pink for subheadings */
+}
+
+/* Skills Tags */
+.tags {
+  margin-bottom: 1rem;
+}
+
+.tags span {
+  display: inline-block;
+  background: #ffc1e3; /* soft light pink */
+  color: #6a1b4d;      /* darker text */
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 4px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #ff80ab; /* same as header */
+  color: #fff;
+  margin-top: 2rem;
+}
